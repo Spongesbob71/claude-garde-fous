@@ -20,6 +20,8 @@ This repo uses the portable `"command": "node"` + `"args"` form, a one-line load
 `CLAUDE_PROJECT_DIR` **environment variable** (read by Node, not the shell) or by walking up the tree,
 matchers on `Bash|PowerShell`, and `"onFailure": "block"` on safety hooks — so it fails closed.
 
+Full write-up with the exact error messages and verified results: **[WINDOWS-HOOKS.md](./WINDOWS-HOOKS.md)**.
+
 ## What it does
 
 | Hook | Event | Effect |
