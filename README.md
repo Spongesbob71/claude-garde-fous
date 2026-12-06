@@ -50,10 +50,10 @@ Then in Claude Code run `/hooks` to check they're loaded, and ask it to run `git
 Regex-based guards reduce common accidents; they are not a sandbox. Obfuscated commands can slip through.
 Keep backups, version control, and an appropriate permission mode.
 
-## Full kit (French)
+## Full kit (English + French)
 
-The **complete kit** adds 3 French skills (code review, test writing, commit messages), 2 subagents (reviewer, tester),
-4 `CLAUDE.md` templates (generic, TypeScript web, Python, Node API) and a detailed French guide (customization, Windows pitfalls, troubleshooting):
+The **complete kit** (English and French editions in one ZIP) adds 3 skills (code review, test writing, commit messages), 2 subagents (reviewer, tester),
+4 `CLAUDE.md` templates (generic, TypeScript web, Python, Node API) and a detailed guide (customization, Windows pitfalls, troubleshooting):
 **https://ko-fi.com/s/74261c1ee9** — buying it also supports this repo.
 
 ---
@@ -65,4 +65,4 @@ journalisent les commandes et formatent le code. **Testés de bout en bout sous 
 de configurations échouent silencieusement (voir « Why another hooks repo? » ci-dessus). Installation : copiez `.claude/`
 à la racine de votre projet, puis `node tests/tester-hooks.js`.
 
-Le **kit complet en français** (skills, sous-agents, modèles CLAUDE.md, guide détaillé) : **https://ko-fi.com/s/74261c1ee9**
+Le **kit complet** (éditions française et anglaise : skills, sous-agents, modèles CLAUDE.md, guide détaillé) : **https://ko-fi.com/s/74261c1ee9**
