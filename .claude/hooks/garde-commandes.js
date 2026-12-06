@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// garde-commandes.js — Hook PreToolUse (outil Bash) pour Claude Code.
+// garde-commandes.js — Hook PreToolUse (outils Bash et PowerShell) pour Claude Code.
 // Bloque les commandes shell destructrices ou risquées AVANT leur exécution.
 // Code de sortie 2 = commande refusée ; le message (stderr) est renvoyé à Claude,
 // qui peut alors proposer une alternative plus sûre.
