@@ -33,6 +33,8 @@ Messages are in French (Claude understands them fine; edit the strings if you pr
 
 ## Install
 
+> **Note (6 Dec 2026):** `.claude/settings.json` (the file that registers the hooks) is being added to this repo shortly. Until then, the hook scripts and tests are here but are not wired up automatically.
+
 ```bash
 # from your project root
 git clone https://github.com/Spongesbob71/claude-garde-fous /tmp/cgf
